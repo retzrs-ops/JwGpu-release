@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JwGpu 説明ページ v0.1.0</title>
+<style>
+:root{
+  --bg:#F3F5F8; --surface:#FFFFFF; --ink:#1B2333; --muted:#5A6478; --line:#D8DDE6;
+  --accent:#0E7C86; --warn:#B4442F; --warn-soft:#FBE9E5; --code:#EEF1F5;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#121722; --surface:#1A2130; --ink:#E6EAF2; --muted:#9AA4B8; --line:#2C3547;
+    --accent:#4FC1C9; --warn:#EE8A75; --warn-soft:#3A221D; --code:#222B3C}
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;
+  font-size:16px;line-height:1.85}
+a{color:var(--accent);text-underline-offset:3px}
+code{font-family:Consolas,monospace;font-size:.92em;background:var(--code);padding:.1em .4em;border-radius:4px}
+.hero{background:var(--ink);color:#F3F5F8;padding:44px 20px 40px}
+@media (prefers-color-scheme:dark){.hero{background:#0B0F17}}
+.hero-in{max-width:760px;margin:0 auto}
+.wordmark{font-weight:700;font-size:clamp(2.4rem,7vw,3.6rem);line-height:1.05;margin:0}
+.lead{color:#D3D9E4;margin:16px 0 0}
+.notice{margin:24px 0 0;padding:12px 16px;border-radius:8px;background:var(--warn-soft);color:var(--warn);
+  border-left:5px solid var(--warn);font-weight:700}
+main{max-width:760px;margin:0 auto;padding:28px 20px 60px}
+section{padding-bottom:24px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{font-size:1.5rem;line-height:1.35;margin:10px 0 12px}
+p{margin:0 0 14px}
+ul,ol{padding-left:1.4em;margin:0 0 14px}
+li{margin:4px 0}
+.dl{text-align:center;margin:18px 0 8px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:1.2rem;padding:16px 36px;border-radius:10px;background:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){.btn{color:#0B0F17}}
+.btn:focus-visible,a:focus-visible{outline:3px solid #B7791F;outline-offset:2px}
+.sub{text-align:center;font-size:.88rem;color:var(--muted);margin:0}
+.note{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.note.warn{background:var(--warn-soft);border-color:transparent;border-left:5px solid var(--warn)}
+footer{border-top:1px solid var(--line);padding:24px 20px 48px;text-align:center;color:var(--muted);font-size:.92rem}
+footer p{margin:0 0 8px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <h1 class="wordmark">JwGpu</h1>
+    <p class="lead">JWW 形式の図面を GPU で扱う CAD ソフト</p>
+    <p class="notice">非公認のソフトです。JWW・JWCAD の開発元・販売元とは関係がありません。名前は互換性を示すためだけに使っています。</p>
+  </div>
+</header>
+<main>
+  <section id="about">
+    <h2>概要</h2>
+    <p>JwGpu は、JWW 形式の図面を GPU を使って扱う CAD です。作図・編集・保存ができ、DXF・DWG の入出力にも対応しています。</p>
+  </section>
+
+  <section id="download">
+    <h2>ダウンロード</h2>
+    <p class="dl"><a class="btn" href="https://github.com/retzrs-ops/JwGpu-release/releases/download/v0.1.0/JwGpu_v0.1.0.zip">JwGpu v0.1.0 をダウンロード（zip）</a></p>
+    <p class="sub"><a href="https://github.com/retzrs-ops/JwGpu-release/releases/tag/v0.1.0">リリースのページ</a></p>
+  </section>
+
+  <section id="usage">
+    <h2>使い方</h2>
+    <ol>
+      <li>ダウンロードした zip を展開します。</li>
+      <li><code>JwGpu.exe</code> を起動します。</li>
+      <li>初回起動時にパスワードを聞かれます。通過すると設定ファイル（<code>jwgpu.jwf</code>）に記録され、次回からは聞かれません。</li>
+    </ol>
+  </section>
+
+  <section id="requirements">
+    <h2>動作環境</h2>
+    <ul>
+      <li>Windows 10 / 11（64bit）</li>
+      <li>GPU（wgpu が動く環境）</li>
+    </ul>
+  </section>
+
+  <section id="caution">
+    <h2>注意</h2>
+    <div class="note warn">
+      <p>試験的な機能があり、実機での確認が済んでいないものがあります。大事な図面は、バックアップを取ってから使ってください。</p>
+    </div>
+  </section>
+
+  <section id="license">
+    <h2>ライセンス</h2>
+    <p>未定です。</p>
+  </section>
+</main>
+<footer>
+  <p><a href="https://retzrs-ops.github.io/">作者のページに戻る</a></p>
+  <p>ソースコードは公開していません。</p>
+</footer>
+</body>
+</html>
