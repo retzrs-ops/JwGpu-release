@@ -6,7 +6,7 @@ JWW 形式の図面を GPU で扱う CAD の配布版です。
 
 ## ダウンロード
 
-**ダウンロード: [JwGpu_v0.1.0.zip](https://github.com/retzrs-ops/JwGpu-release/releases/download/v0.1.0/JwGpu_v0.1.0.zip)**（[リリースのページ](https://github.com/retzrs-ops/JwGpu-release/releases/tag/v0.1.0)）
+**ダウンロード: [JwGpu_v0.2.0.zip](https://github.com/retzrs-ops/JwGpu-release/releases/download/v0.2.0/JwGpu_v0.2.0.zip)**（[リリースのページ](https://github.com/retzrs-ops/JwGpu-release/releases/tag/v0.2.0)）
 
 zip を展開して、`JwGpu.exe` を起動します。
 
